@@ -28,13 +28,13 @@ $ echo "hello world\nthis is a test\n" | cargo run
 ### Using tags
 
 ```bash
-Show lines only
+# Show lines only
 $ cargo run -- --l test.txt
 
-Show words only
+# Show words only
 $ cargo run -- --w test.txt
 
-Show bytes only
+# Show bytes only
 $ cargo run -- --c test.txt
 ```
 
