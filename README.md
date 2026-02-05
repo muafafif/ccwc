@@ -3,7 +3,7 @@
 This is a practice for the `wc` command in Rust. This challenge is inspired by [CodingChallenges.fyi](https://codingchallenges.fyi/challenges/challenge-wc/).
 
 
-## Usage
+## Usage 
 
 ### Using file
 
